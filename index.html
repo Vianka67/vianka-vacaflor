@@ -1,4 +1,178 @@
-# 👩‍💻 Vianka Vaca Flores
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vianka Vaca Flores — Portafolio</title>
+  <meta name="description" content="Portafolio profesional de Vianka Vaca Flores - Estudiante de Ingeniería en Sistemas. Python, Django, PostgreSQL, React/Angular." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#94a3b8; --accent1:#7c3aed; --accent2:#06b6d4;
+      --glass: rgba(255,255,255,0.05);
+      --radius:16px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#071026 60%);color:#e6eef8;min-height:100vh;}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+    header{display:flex;gap:24px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:24px;overflow:hidden;flex:0 0 120px;border:3px solid rgba(255,255,255,0.06);background:linear-gradient(135deg,var(--accent1),var(--accent2));display:grid;place-items:center;font-weight:700}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .hero-actions{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.04);cursor:pointer;color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+    .btn--primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));box-shadow:0 6px 20px rgba(12,15,30,0.45);border:none}
+    .badge{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+    main{margin-top:28px}
+    .grid{display:grid;gap:18px}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:10px;font-weight:600;color:#cfe9ff}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .project-img{height:140px;border-radius:10px;background:linear-gradient(135deg,#0f1724,#071026);display:grid;place-items:center;color:var(--muted);font-size:13px;border:1px dashed rgba(255,255,255,0.03)}
+    footer{margin-top:28px;padding:14px;border-radius:12px;background:rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center}
+    .contact a{color:var(--accent2);text-decoration:none}
+    .split{display:flex;gap:18px;align-items:center}
+    @media (max-width:880px){.cards{grid-template-columns:1fr}.avatar{width:96px;height:96px;border-radius:12px}} 
+    /* subtle animated background shapes */
+    .bg-blob{position:fixed;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;filter:blur(60px);opacity:0.3;background:linear-gradient(135deg,var(--accent1),var(--accent2));z-index:0}
+    .bg-blob2{position:fixed;left:-140px;bottom:-120px;width:360px;height:360px;border-radius:50%;filter:blur(60px);opacity:0.2;background:linear-gradient(135deg,#0ea5a4,#34d399);z-index:0}
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap}
+    .meta{display:flex;gap:12px;align-items:center;color:var(--muted);font-size:13px}
+    .divider{height:1px;background:rgba(255,255,255,0.02);margin:18px 0;border-radius:2px}
+  </style>
+</head>
+<body>
+  <div class="bg-blob" aria-hidden></div>
+  <div class="bg-blob2" aria-hidden></div>
+  <div class="container">
+    <header>
+      <div class="avatar" title="Vianka Vaca Flores">
+        <!-- Reemplaza src con tu foto real -->
+        <img src="https://avatars.githubusercontent.com/u/0?v=4" alt="Avatar">
+      </div>
+      <div style="flex:1;z-index:1">
+        <h1>Vianka Vaca Flores <span class="badge">Estudiante • Ingeniería en Sistemas</span></h1>
+        <p class="lead">Apasionada por el desarrollo de software. Trabajo con <strong>Python</strong>, <strong>Django</strong>, <strong>PostgreSQL</strong> y <strong>React/Angular</strong>. Actualmente construyendo proyectos con arquitectura de microservicios.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="https://github.com/Vianka67/vianka-vacaflor" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
+          <a class="btn" href="#proyectos">Proyectos</a>
+          <a class="btn" href="#contacto">Contacto</a>
+        </div>
+        <div style="margin-top:12px" class="meta">
+          <div class="muted">📍 Universidad Nacional del Oriente</div>
+          <div class="muted">🎓 4° semestre</div>
+        </div>
+      </div>
+    </header>
 
-¡Hola! Soy **Vianka Vaca Flores**, estudiante de Ingeniería en Sistemas en la Universidad Nacional del Oriente (UNO).  
-Apasionada por el desarrollo de software, especialmente con **Python**, **Django**, **PostgreSQL** y **React/Angular**.
+    <main>
+      <section style="margin-top:18px" class="grid">
+        <div class="card">
+          <h3>Sobre mí</h3>
+          <p class="muted">Soy estudiante de Ingeniería en Sistemas con interés en backend y arquitecturas escalables. Me gusta crear soluciones practicas: sistemas de ventas, gestión de inventario y aplicaciones móviles. Me enfoco en escribir código limpio, trabajar con bases de datos relacionales y aprender DevOps.</p>
+          <div class="divider"></div>
+          <div>
+            <strong>Habilidades</strong>
+            <div class="skills" style="margin-top:10px">
+              <span class="skill">Python</span>
+              <span class="skill">Django REST</span>
+              <span class="skill">PostgreSQL</span>
+              <span class="skill">React</span>
+              <span class="skill">Angular</span>
+              <span class="skill">Docker (básico)</span>
+              <span class="skill">Git & GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Datos</h3>
+          <p class="muted">Trabajo con proyectos reales y tareas universitarias que incluyen diseño de base de datos, APIs REST y frontends. Aquí muestro algunos proyectos destacados y enlaces para que puedas revisar el código y el despliegue.</p>
+          <div style="margin-top:12px" class="chips">
+            <span class="badge">Microservicios</span>
+            <span class="badge">APIs REST</span>
+            <span class="badge">Proyectos académicos</span>
+            <span class="badge">Presentaciones UNO</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="proyectos" style="margin-top:22px">
+        <h2>Proyectos destacados</h2>
+        <div class="cards" style="margin-top:12px">
+
+          <article class="card">
+            <div class="project-img">Sistema de gestión cafetería<br><small class="muted">Django + PostgreSQL</small></div>
+            <h3 style="margin-top:12px">El Sabor Bueno</h3>
+            <p class="muted">Sistema web para gestionar ventas, inventario y reportes. Incluye módulo de usuarios, ventas y reportes diarios/mensuales.</p>
+            <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+              <div class="meta"><span class="muted">Repo</span><a style="margin-left:8px;color:inherit;" href="https://github.com/Vianka67/vianka-vacaflor" target="_blank">vianka-vacaflor</a></div>
+              <a class="btn" href="#">Ver más</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="project-img">App Tradición Criolla<br><small class="muted">React Native</small></div>
+            <h3 style="margin-top:12px">Tradición Criolla</h3>
+            <p class="muted">App móvil tipo catálogo/ventas con roles y reportes. Demo local con navegación y diseño sencillo.</p>
+            <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+              <div class="meta"><span class="muted">Tecnologías</span><span style="margin-left:8px">React Native • GraphQL (demo)</span></div>
+              <a class="btn" href="#">Ver más</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="project-img">Sistema Experto Médico<br><small class="muted">Python • Tkinter</small></div>
+            <h3 style="margin-top:12px">Sistema Experto Médico</h3>
+            <p class="muted">Aplicación de escritorio para diagnóstico básico mediante reglas e inferencia. Ideal para demostrar lógica y estructuras de datos.</p>
+            <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+              <div class="meta"><span class="muted">Tipo</span><span style="margin-left:8px">Proyecto académico</span></div>
+              <a class="btn" href="#">Ver más</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="project-img">Microservicios (Plan)<br><small class="muted">Django • REST</small></div>
+            <h3 style="margin-top:12px">Arquitectura de Microservicios</h3>
+            <p class="muted">Plan y diseño para separar users-service y orders-service, cada uno con su BD PostgreSQL y comunicación por REST / JWT.</p>
+            <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+              <div class="meta"><span class="muted">Estado</span><span style="margin-left:8px">En desarrollo</span></div>
+              <a class="btn" href="#">Ver más</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="contacto" style="margin-top:22px">
+        <h2>Contacto</h2>
+        <div class="card" style="display:flex;flex-direction:column;gap:12px">
+          <p class="muted">Si querés revisar el código o hablar sobre una colaboración o práctica, escribime.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <a class="btn" href="mailto:viankavacaflores@gmail.com">✉️ viankavacaflores@gmail.com</a>
+            <a class="btn" href="https://github.com/Vianka67" target="_blank">🐙 GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/vianka-vaca" target="_blank">🔗 LinkedIn</a>
+          </div>
+          <div class="divider"></div>
+          <div class="muted">Nota: reemplaza las imágenes y enlaces por los reales de tus proyectos. Para publicar como página web, subí este archivo a GitHub y activa GitHub Pages en la rama <code>main</code>.</div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="muted">© Vianka Vaca Flores — Portafolio | Estudiante de Ingeniería en Sistemas</div>
+      <div class="split">
+        <div class="muted">Hecho con ❤️ • Python, Django, React</div>
+        <div class="muted">Última actualización: Nov 6, 2025</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
